@@ -106,6 +106,6 @@ int main() {
 /*
 Check your understanding
 1. The rules are in BankAccount. This keeps the balance correct no matter which View uses it.
-2. I would change AccountView to display the converted balance in dollars. The account still stores rupees.
+2. I would change AccountView for the dollar display. The account's balance and deposit or withdrawal rules stay the same.
 3. BankAccount should not print because a mobile app could use the same account rules with a different screen.
 */

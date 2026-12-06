@@ -152,7 +152,7 @@ int main() {
 
 /*
 Check your understanding
-1. I added one getGrade method (6 lines) to Gradebook and changed 0 lines in ReportController. A new View can use the same controller.
+1. I changed 0 lines in Gradebook and 0 lines in ReportController. The grade rule is already in Gradebook, so I only added GradeView and connected it in main.
 2. The line view->showReport(model) uses late binding. showReport must be virtual so the correct View's version runs.
 3. The letter-grade rule belongs in Gradebook because it is a rule about marks. GradeView only prints the result.
 */
